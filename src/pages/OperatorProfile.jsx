@@ -79,7 +79,7 @@ export default function OperatorProfile() {
               <li className="flex justify-between border-b border-white/10 pb-1">
                 <span className="text-tactical-teal/60">CGPA:</span>
                 <span className="uppercase font-bold text-tactical-amber">
-                  9.21
+                  9.20
                 </span>
               </li>
             </ul>
